@@ -3,8 +3,8 @@
  */
 module.exports = {
   siteMetadata: {
-    title: `jcsung-website-2`,
-    siteUrl: `https://www.yourdomain.tld`,
+    title: `Jeffrey Sung's Personal Website`,
+    siteUrl: `https://www.jcsung.net`,
   },
   plugins: [],
 }
